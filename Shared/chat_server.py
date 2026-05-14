@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-Portable AI Chat Server
-=======================
+USB-LLM Chat Server
+====================
 A zero-dependency Python HTTP server that:
   1. Serves the FastChatUI.html web interface
   2. Saves/loads chat history as JSON files on the USB drive
@@ -167,7 +167,7 @@ def ensure_data_dir():
 
 
 class ChatHandler(http.server.BaseHTTPRequestHandler):
-    """Handles all HTTP requests for the Portable AI Chat."""
+    """Handles all HTTP requests for the USB-LLM Chat."""
 
     def log_message(self, format, *args):
         """Print all requests for easy debugging."""
@@ -527,7 +527,7 @@ def main():
 
     print()
     print("=" * 55)
-    print("  Portable AI — Chat Server")
+    print("  USB-LLM — Chat Server")
     print("=" * 55)
     print()
     print(f"  Local Access:    http://localhost:{CHAT_SERVER_PORT}")

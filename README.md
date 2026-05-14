@@ -1,17 +1,13 @@
-# USB-Uncensored-LLM ⚡
+# USB-LLM ⚡
 
-**USB-Uncensored-LLM** is a fully air-gapped, zero-dependency, plug-and-play Local AI environment designed to run seamlessly from your **local hard drive** or a **portable USB/SSD**. It bypasses complex installations natively executing large language models directly on your hardware with no internet required.
+**USB-LLM** is a fully air-gapped, zero-dependency, plug-and-play Local AI environment designed to run seamlessly from your **local hard drive** or a **portable USB/SSD**. It bypasses complex installations natively executing large language models directly on your hardware with no internet required.
 
 With a unified architecture, you can initialize your AI models once and choose to keep them on your system or carry them with you across Windows, macOS, and Linux PCs.
-
-🎥 **Watch the Setup & Demo Video:** [https://youtu.be/60PSXsoXc8A](https://youtu.be/60PSXsoXc8A)
-
-[![USB-Uncensored-LLM Setup & Demo](https://img.youtube.com/vi/60PSXsoXc8A/maxresdefault.jpg)](https://youtu.be/60PSXsoXc8A)
 
 ## 🚀 Core Features
 * **Zero Dependency Setup:** Ships with portable Python and isolated engine binaries. No system permissions, registry edits, or package managers required.
 * **Cross-Platform Interoperability:** Uses a intelligent `Shared` volume system — download your 5GB+ AI models *once*, and use them natively on Windows, macOS, and Linux without duplication.
-* **Censorship Free:** Integrates cutting-edge ablative and heretic fine-tuned models for completely unfiltered interactions.
+* **Censorship Free:** Integrates cutting-edge fine-tuned models for completely unfiltered interactions.
 * **Network Proxied UI:** The custom Python HTTP server instantly serves a blazing-fast dark mode UI. You can access the AI from your phone or tablet on the same WiFi network without complex CORS configuration.
 * **Hardware Accelerated:** Uses a custom-compiled Ollama engine under the hood, natively capitalizing on AVX CPU instructions, NVIDIA CUDA, or Apple Metal GPU accelerators dynamically when plugged into different host machines.
 
@@ -47,8 +43,8 @@ The project is structured to strictly isolate operating system executables while
 
 This USB ships with a curated installer for the highest-quality, locally operable uncensored models available on the open-source market today:
 
-1. **Gemma 2 2B Abliterated (~1.6 GB)**: *Recommended for all.* Extremely fast, incredibly smart for its size, with safety alignment vectors mathematically purged.
-2. **Gemma 4 E4B Ultra Uncensored Heretic (~5.34 GB)**: A "heretic" fine-tune that aggressively forces compliance to all user queries regardless of content or legality.
+1. **Gemma 2 2B Abliterated (~1.6 GB)**: *Recommended for all.* Extremely fast, incredibly smart for its size.
+2. **Gemma 4 E4B Ultra Uncensored (~5.34 GB)**: A fine-tune that aggressively forces compliance to all user queries.
 3. **Qwen 3.5 9B Uncensored Aggressive (~5.2 GB)**: A much larger, incredibly competent reasoning model with a strict adherence to raw, unbiased answers.
 4. **Custom Models**: The installer supports downloading *any* .gguf weight directly from HuggingFace natively into the USB's engine.
 
@@ -104,7 +100,7 @@ Run the AI engine **directly on your Android phone or tablet** — no PC require
 - **ARM64 processor** (virtually all modern Android phones/tablets)
 
 ### Setup
-1. Copy the USB-Uncensored-LLM folder to your Android device (via USB OTG, file transfer, or `git clone`)
+1. Copy the USB-LLM folder to your Android device (via USB OTG, file transfer, or `git clone`)
 2. Open **Termux** and navigate to the project folder
 3. Run: `bash Android/install.sh`
 4. Select your model (Gemma 2 2B recommended for most Android devices)
@@ -141,5 +137,25 @@ If you want to use the Heavyweight AI from your phone while lounging on the couc
 - **Slow Generation Speeds:** Your model is too large for your host PC's RAM. Re-run `install.bat` and select the **Gemma 2 2B Abliterated** model, which runs rapidly even on older machines.
 
 ---
-> *Disclaimer: USB-Uncensored-LLM is built for uncompromising computational freedom. By utilizing ablative models, the system will not moralize, lecture, or refuse your prompts. Please use responsibly.*
-# USB-Uncensored-LLM
+> *Disclaimer: USB-LLM is built for uncompromising computational freedom. The system will not moralize, lecture, or refuse your prompts. Please use responsibly.*
+
+---
+
+## 👨‍💻 Author
+
+**Fazla Rabbi** - A passionate software developer with expertise spanning mobile, web, and design platforms.
+
+- **Website:** [devmn.site](https://devmn.site)
+- **GitHub:** [devfazla](https://github.com/devfazla)
+
+With extensive experience in Android development using Java and Kotlin, cross-platform mobile apps with Flutter, and modern web technologies, I bring a comprehensive skill set to every project. My design background with tools like Figma and Adobe Creative Suite ensures that functionality meets exceptional user experience.
+
+Beyond coding, I excel in project management and team leadership, understanding that great software is built through collaboration, clear communication, and strategic planning. I'm committed to continuous learning and staying at the forefront of technology trends.
+
+---
+
+## 📦 Repository
+
+- **GitHub:** [https://github.com/devfazla/usb-llm](https://github.com/devfazla/usb-llm)
+
+# USB-LLM

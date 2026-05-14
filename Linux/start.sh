@@ -1,10 +1,10 @@
 #!/bin/bash
 # ===================================================
-#  Portable AI - Fast Web Chat (Linux)
+#  USB-LLM - Fast Web Chat (Linux)
 # ===================================================
 
 echo "==================================================="
-echo "    Portable AI - Fast Web Chat Mode (Linux)"
+echo "    USB-LLM - Fast Web Chat Mode (Linux)"
 echo "==================================================="
 echo ""
 echo "  Launches the AI engine + browser chat UI."

@@ -1,9 +1,9 @@
 @echo off
-title Portable AI - Setup
+title USB-LLM - Setup
 color 0E
 
 echo ===================================================
-echo     PORTABLE AI - USB SETUP
+echo     USB-LLM - USB SETUP
 echo ===================================================
 echo.
 echo  This will download and configure AI models onto

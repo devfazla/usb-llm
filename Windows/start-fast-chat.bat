@@ -1,9 +1,9 @@
 @echo off
-title Portable AI - Fast Web Chat
+title USB-LLM - Fast Web Chat
 color 0B
 
 echo ===================================================
-echo     Portable AI - Fast Web Chat Mode
+echo     USB-LLM - Fast Web Chat Mode
 echo ===================================================
 echo.
 echo  Launches the AI engine + browser chat UI.
